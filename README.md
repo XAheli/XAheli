@@ -131,14 +131,14 @@ Here are some ideas to get you started:
 <!-- [![Aheli's GitHub Stats] -->
 
 
-<a href="https://github.com/XAheli/github-readme-stats">
+<!-- <a href="https://github.com/XAheli/github-readme-stats">
   <img height=200 align="center" src="https://github-readme-stats.vercel.app/api?username=XAheli" />
 </a>
 <a href="https://github.com/XAheli/convoychat">
   <img height=200 align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=XAheli&layout=compact&langs_count=8&card_width=320" />
 </a>
 
-
+ -->
 
 
 
