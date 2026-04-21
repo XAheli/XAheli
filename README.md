@@ -161,10 +161,11 @@ Here are some ideas to get you started:
 </td><td valign="top" width="40%">
 <a href="https://open.spotify.com/user/n6ucfwtlprmz4lop5eqlfnbvx"><img src="https://spotify-recently-played-readme.vercel.app/api?user=n6ucfwtlprmz4lop5eqlfnbvx&width=400&count=3" width="380px"></a>
 </td><td valign="top" width="18%">
-<a href="https://calendly.com/ahelipoddar2003/30min"><img src="https://i.postimg.cc/8zMy25r3/schedule-Ca-L.webp" width="205px"></a>
+<a href="https://cal.com/xaheli" target="_blank"><img src="https://i.postimg.cc/8zMy25r3/schedule-Ca-L.webp" width="205px"></a>
 </td></tr></table>
 
 <br/>
+
 
 ![Aheli Poddar](./bottom_header.svg)
 
